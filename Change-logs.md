@@ -1,6 +1,7 @@
 # Change logs
 
 ## Alpha 0.0.2
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.2.zip
 ### New features
 - It's not longer possible to edit/move blocks with the "preventInteraction" flag
 - It's now possible to "comment out" blocks using the "blocks: toggle commented" action (default shortcut: K)
@@ -31,4 +32,6 @@
 - keybind.js was replaced by keybind.json for obvious security reasons
 
 ## Alpha 0.0.1
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.1.zip
+### New features
 - First working version
