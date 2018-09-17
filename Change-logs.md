@@ -1,4 +1,15 @@
 # Change logs
+## Alpha 0.0.3
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.3.zip
+### New features
+- Tabs are re-opened when launching Sekoya
+
+### Fixes
+- Commenting a block properly set the files as modified
+- Fixed an issue with the behaviour-tree-creator theme and or/and blocks layout
+
+### Known issues
+- New tabs layout isn't exactly as it should be when opening a bunch of files
 
 ## Alpha 0.0.2
 Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.2.zip
