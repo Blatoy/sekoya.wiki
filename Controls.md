@@ -35,6 +35,12 @@
 | `Ctrl + V`  | Paste copied blocks at mouse position |
 | `Click + Drag`  | Select multiple blocks |
 
+# Block management
+| `Space`  | Open selected block settings |
+| `K`  | Enable / disable selected block |
+| `M`  | Fold / unfold children |
+| `R`  | Auto layout |
+
 # Link creation
 | Shortcut  | Action |
 | ------------- | ------------- |
