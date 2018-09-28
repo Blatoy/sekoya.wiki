@@ -1,4 +1,19 @@
 # Change logs
+## Alpha 0.0.4
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.4.zip
+### New features
+- Scrollbars
+
+### Changes
+- Changed closest block selection behaviour
+- Improved performance when zooming out a lot in really huge files
+
+### Fixes
+- Selection is now working as expected with hidden blocks
+- The app no longer auto closes after 3 seconds during the "You have unsaved changes" dialog
+- When undoing blocks are now restored in the correct order
+- Block with the "preventInteraction" attribute cannot be copied anymore
+
 ## Alpha 0.0.3
 Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.3.zip
 ### New features
