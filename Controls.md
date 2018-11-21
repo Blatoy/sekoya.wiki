@@ -67,6 +67,7 @@ Please note that this will be changed in the future in the favor of an easier to
 | `Escape (while linking)`  | Cancel block linking |
 | `Click (while linking)`  | Link to block and cancel block linking |
 | **`Click + Ctrl (while linking)`**  | Link to block and continue block linking |
+| `T`  | Link selected block to the nearest block above. If it fails it tries with the parent of the nearest block above |
 
 # Tab management
 | Shortcut  | Action |
