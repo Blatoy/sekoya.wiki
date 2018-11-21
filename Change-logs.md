@@ -16,7 +16,6 @@ The goal of the use-app-data branch is to move all config files (block-definitio
 - Styles related to blocks are now per block-definitions instead of being global
 - Debug mode has been added in the global config
 - Styles are now located in a more accessible place
-- 
 
 ### Fixes
 - Multiselect values are now working as expected
