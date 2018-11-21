@@ -1,6 +1,6 @@
 # Change logs
 ## Beta "use-app-data 2"
-Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.4.zip
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-use-app-data-build-2.zip
 ### Notes
 The goal of the use-app-data branch is to move all config files (block-definitions, block-parsers, styles) in the %appdata% folder (or equivalent) and make it so a Sekoya update doesn't break the old config. HOWEVER, this hasn't been implemented yet in this version.
 
