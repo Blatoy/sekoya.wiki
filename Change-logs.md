@@ -1,4 +1,30 @@
 # Change logs
+## Beta "use-app-data 2"
+Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.4.zip
+### Notes
+The goal of the use-app-data branch is to move all config files (block-definitions, block-parsers, styles) in the %appdata% folder (or equivalent) and make it so a Sekoya update doesn't break the old config. HOWEVER, this hasn't been implemented yet in this version.
+
+### New features
+- It's now possible to "disable" multiple blocks at the same time with a selection.
+- Link selected block to "suitable parent" by pressing T. It links the selected block to the nearest block above it, or to the parent of the nearest block above it.
+- "Fullscreen" can be enabled by pressing F11. Fullscreen hides the block list on the left.
+- Some block will now have a short description (can be configured in the help.json), still a work in progress
+- Some "auto-testing" features have been added when debug mode is enabled. (Sadly, unit-tests are still missing)
+
+### Changes
+- Settings related to blocks are now per block-definitions instead of being global
+- Styles related to blocks are now per block-definitions instead of being global
+- Debug mode has been added in the global config
+- Styles are now located in a more accessible place
+- 
+
+### Fixes
+- Multiselect values are now working as expected
+- Some blocks no longer have a wrong type when the useAttributeAsTagName is used
+- ctrl-delete can no longer be used to delete blocks with the "preventInteraction" flag
+- The file will no longer be marked as "edited" when failing to delete a block
+- (Awesomenauts) The root block no longer uses an uppercase
+
 ## Alpha 0.0.4
 Download: https://orikaru.net/dl/sekoya/sekoya-win32-x64-alpha-0.0.4.zip
 ### New features
